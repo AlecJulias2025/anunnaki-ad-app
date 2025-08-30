@@ -1,0 +1,27 @@
+# --- GitHub & Vercel ---
+# No keys needed here; handled by OAuth
+
+# --- Helius RPC ---
+NEXT_PUBLIC_SOLANA_RPC_URL=""
+
+# --- Server Wallet (Your Master Authority) ---
+SERVER_WALLET_SECRET_KEY=""
+
+# --- Supabase Database ---
+SUPABASE_URL=""
+SUPABASE_ANON_KEY=""
+POSTGRES_URL="" # For direct server access
+
+# --- Cloudflare R2 Image Storage ---
+R2_ENDPOINT=""
+R2_ACCOUNT_ID=""
+R2_ACCESS_KEY_ID=""
+R2_SECRET_ACCESS_KEY=""
+NEXT_PUBLIC_R2_PUBLIC_URL="https" # Your public R2.dev domain
+
+# --- On-Chain Program Addresses (Populated in Sprint 2) ---
+NEXT_PUBLIC_COLLECTION_MINT_ADDRESS=""
+NEXT_PUBLIC_MERKLE_TREE_ADDRESS=""
+
+# --- USDC Details (Devnet USDC Mint Address) ---
+NEXT_PUBLIC_USDC_MINT_ADDRESS="Gh9ZwEmdLJ8DscKNTkTqPbNwLNNBjuSzaG9Vp2KGtKJr"
